@@ -1,7 +1,6 @@
 🧠 Impresso Datalab Notebooks Wiki
 
 (Work in Progress)
-
 # 🧪 Workshops
 
 ## WS4 Luxembourg, 30-31 Oct 2025
