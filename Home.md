@@ -4,7 +4,7 @@
 # 🧪 Workshops
 
 ## WS4 Luxembourg, 30-31 Oct 2025
-We are proposing experiments during this workshop. Please refer to the *development* platform of Impresso:[dev.impresso-project.ch](https://dev.impresso-project.ch)
+We are proposing experiments during this workshop. Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
 
 ### Setup instructions
 1. **get your *development* Public API token**: log in with your *development* Impresso account and retrieve your token from:
@@ -15,6 +15,7 @@ from impresso import connect
 
 impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 ```
+
 ### 📚 Workshop Notebooks
 
 [1. Linking Resources to internal](link)
