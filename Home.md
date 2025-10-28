@@ -45,3 +45,8 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 [4. Exploring Event Detection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/EventDetectionGranularity.ipynb)
 
 [5. What about multimodality?](link)
+
+### Workshop Slides
+[1_WS4_Impresso_Introduction](https://docs.google.com/presentation/d/1gMCzcG8qjaMZaVq_Ez7WbPg_2MWabr_gwkU2_7aGwH4/edit?slide=id.g38dd7ef33a4_0_922#slide=id.g38dd7ef33a4_0_922)
+
+[2_WS4_Workshop_Instructions](https://docs.google.com/presentation/d/1fNPuKljJKqI2g0xhVhJbfjXcYdQLhwAgHpVmlCnnPOM/edit?slide=id.g39d5f99cfc3_1_138#slide=id.g39d5f99cfc3_1_138)
