@@ -3,9 +3,13 @@
 ## WS4 Luxembourg, 30-31 Oct 2025
 Exploring potential uses of embeddings to advance the Impresso Web App and Datalab. 
 
-Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
+☎️ 🪲 For communication and bugs, join our [Discord channel](https://discord.com/channels/1339181811271602187/1432312295945670716)
+
+
 
 ### 🔧 Setup instructions
+Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
+
 1. **get your *development* Public API token**: log in with your *development* Impresso account and retrieve your token from:
 https://dev.impresso-project.ch/datalab/token
 2. **connect to the *development* Public API**: ensure that your notebooks point to the *development* version of the Impresso Public API:
