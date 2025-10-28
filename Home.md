@@ -3,7 +3,7 @@
 ## WS4 Luxembourg, 30-31 Oct 2025
 Exploring potential uses of embeddings to advance the Impresso Web App and Datalab. 
 
-☎️ 🪲 For communication and bugs, join our [Discord channel](https://discord.com/channels/1339181811271602187/1432312295945670716)
+☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.com/channels/1339181811271602187/1432312295945670716) #ws4-embeddings and #ws4-ws4-embeddings-errors
 
 💾 [Google drive](https://drive.google.com/drive/folders/1lr3tOkjL9cz5XVTIPzbfr31Ny_lH270D): slides & word documents for notes keeping
 
