@@ -7,9 +7,7 @@ Exploring potential uses of embeddings to advance the Impresso Web App and Datal
 
 💾 [Google drive](https://drive.google.com/drive/folders/1lr3tOkjL9cz5XVTIPzbfr31Ny_lH270D): slides & word documents for notekeeping
 
-<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/7b6942f6-10ad-4844-8803-b91e332277d0" />
-[Workshop Agenda](https://docs.google.com/document/d/1VD5z9V89RTWiRS8jb1K6k63o7EHYkJe4OeNs3QzlsWs/edit?usp=sharing)
-
+🗓️ [Workshop Agenda](https://docs.google.com/document/d/1VD5z9V89RTWiRS8jb1K6k63o7EHYkJe4OeNs3QzlsWs/edit?tab=t.0)
 
 ### 🔧 Setup instructions
 Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
