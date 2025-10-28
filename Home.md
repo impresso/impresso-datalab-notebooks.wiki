@@ -32,6 +32,17 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 #### Other notebooks documenting Impresso py
 - [Notebooks Impresso-py repository](https://github.com/impresso/impresso-py/tree/main/examples/notebooks)
 
+#### Known technical limitations
+
+1. This is the first public exposure of the embeddings in the interface: expect a few rough edges.
+2. The system works, but can be fragile at times (wrap code in try/except)
+3. Embeddings of external documents is supported, but avoid very large texts. (max ~ 10,000 characters)
+4. Mind the limit page size argument: Use a low value (3-5) when searching by embeddings
+5. Rate limits may interrupt your code - avoid talking to Impresso in long for loops (add pauses time.sleep)
+6. You will certainly experience query latency or time-outs - please be patient and retry (especially when you see code 418). 
+7. Occasionally, the firewall might throw a spanner (talk to us if you see an error with HTML in it)
+8. In short: Things should work, but please handle them gently - thanks !
+
 
 ### 📚 Workshop Notebooks
 [Introduction - A Quick Overview of the Impresso Embedding API](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/Impresso_Intro_Embedding_API.ipynb)
@@ -45,17 +56,6 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 [4. Exploring Event Detection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/EventDetectionGranularity.ipynb)
 
 [5. What about multimodality?](link)
-
-#### Known technical limitations
-
-1. This is the first public exposure of the embeddings in the interface: expect a few rough edges.
-2. The system works, but can be fragile at times (wrap code in try/except)
-3. Embeddings of external documents is supported, but avoid very large texts. (max ~ 10,000 characters)
-4. Mind the limit page size argument: Use a low value (3-5) when searching by embeddings
-5. Rate limits may interrupt your code - avoid talking to Impresso in long for loops (add pauses time.sleep)
-6. You will certainly experience query latency or time-outs - please be patient and retry (especially when you see code 418). 
-7. Occasionally, the firewall might throw a spanner (talk to us if you see an error with HTML in it)
-8. In short: Things should work, but please handle them gently - thanks !
 
 
 ### Workshop Slides
