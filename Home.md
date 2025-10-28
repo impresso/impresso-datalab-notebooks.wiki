@@ -1,12 +1,11 @@
-🧠 Impresso Datalab Notebooks Wiki
-
-(Work in Progress)
-# 🧪 Workshops
+# 🧠 Impresso Datalab Workshops Wiki
 
 ## WS4 Luxembourg, 30-31 Oct 2025
-We are proposing experiments during this workshop. Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
+Exploring potential uses of embeddings to advance the Impresso Web App and Datalab. 
 
-### Setup instructions
+Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
+
+### 🔧 Setup instructions
 1. **get your *development* Public API token**: log in with your *development* Impresso account and retrieve your token from:
 https://dev.impresso-project.ch/datalab/token
 2. **connect to the *development* Public API**: ensure that your notebooks point to the *development* version of the Impresso Public API:
@@ -15,16 +14,27 @@ from impresso import connect
 
 impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 ```
+### 📝 Documentation
+- [Impresso Py](https://impresso.github.io/impresso-py/) 
+- [Impresso Public API](https://impresso-project.ch/public-api/v1/docs/)
+
+#### Notebooks documenting embeddings 
+- [Tools](https://github.com/impresso/impresso-py/blob/embeddings-search/examples/notebooks/tools.ipynb)
+- [Experiments](https://github.com/impresso/impresso-py/blob/embeddings-search/examples/notebooks/experiments.ipynb)
+- [Images](https://github.com/impresso/impresso-py/blob/embeddings-search/examples/notebooks/images.ipynb)
+
+#### Other notebooks documenting Impresso py
+- [Notebooks Impresso-py repository](https://github.com/impresso/impresso-py/tree/main/examples/notebooks)
+
 
 ### 📚 Workshop Notebooks
 
-[1. Linking Resources to internal](link)
+[1. RAG & OCR](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/ImpressoRag.ipynb)
 
-[2. Align multilingual data](link)
+[2. Align multilingual data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/MultiLingual.ipynb)
 
-[3. Multimodality](link)
+[3. Connecting your data to Impresso](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/docking2impresso.ipynb)
 
-[4. Multimodality](link)
+[4. Exploring Event Detection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/EventDetectionGranularity.ipynb)
 
-Special challenge:
-[5. Opening new perspectives: OCR and RAG]()
+[5. What about multimodality?](link)
