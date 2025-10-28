@@ -28,6 +28,7 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 
 
 ### 📚 Workshop Notebooks
+- [Introduction - A Quick Overview of the Impresso Embedding API](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/Impresso_Intro_Embedding_API.ipynb)
 
 [1. RAG & OCR](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/ImpressoRag.ipynb)
 
