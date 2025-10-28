@@ -5,6 +5,7 @@ Exploring potential uses of embeddings to advance the Impresso Web App and Datal
 
 ☎️ 🪲 For communication and bugs, join our [Discord channel](https://discord.com/channels/1339181811271602187/1432312295945670716)
 
+💾 [Google drive](https://drive.google.com/drive/folders/1lr3tOkjL9cz5XVTIPzbfr31Ny_lH270D): slides & word documents for notes keeping
 
 
 ### 🔧 Setup instructions
