@@ -21,7 +21,7 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 ```
 ### 📝 Documentation
 - [Impresso Py](https://impresso.github.io/impresso-py/) 
-- [Impresso Public API](https://dev.impresso-project.ch/public-api/v1/docs/)
+- [Impresso Public API](https://dev.impresso-project.ch/public-api/v1/docs/) (*development* version) 
 - [Impresso Hugging Face](https://huggingface.co/impresso-project)
 
 #### Notebooks documenting embeddings
