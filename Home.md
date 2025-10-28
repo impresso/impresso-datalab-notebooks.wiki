@@ -65,5 +65,6 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 5. Rate limits may interrupt your code - avoid talking to Impresso in long for loops (add pauses time.sleep)
 6. You will certainly experience query latency or time-outs - please be patient and retry (especially when you see code 418). 
 7. Occasionally, the firewall might throw a spanner (talk to us if you see an error with HTML in it)
+
 In short: Things should work, but please handle them gently - thanks !
 
