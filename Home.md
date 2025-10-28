@@ -46,6 +46,18 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 
 [5. What about multimodality?](link)
 
+#### Known technical limitations
+
+1. This is the first public exposure of the embeddings in the interface: expect a few rough edges.
+2. The system works, but can be fragile at times (wrap code in try/except)
+3. Embeddings of external documents is supported, but avoid very large texts. (max ~ 10,000 characters)
+4. Mind the limit page size argument: Use a low value (3-5) when searching by embeddings
+5. Rate limits may interrupt your code - avoid talking to Impresso in long for loops (add pauses time.sleep)
+6. You will certainly experience query latency or time-outs - please be patient and retry (especially when you see code 418). 
+7. Occasionally, the firewall might throw a spanner (talk to us if you see an error with HTML in it)
+8. In short: Things should work, but please handle them gently - thanks !
+
+
 ### Workshop Slides
 [1_WS4_Impresso_Introduction](https://docs.google.com/presentation/d/1gMCzcG8qjaMZaVq_Ez7WbPg_2MWabr_gwkU2_7aGwH4/edit?slide=id.g38dd7ef33a4_0_922#slide=id.g38dd7ef33a4_0_922)
 
