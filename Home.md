@@ -32,13 +32,13 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 
 [1. Connecting external data to Impresso](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/docking2impresso.ipynb)
 
-[2. Multilingual embeddings and text reuse](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/MultiLingual.ipynb)
+[2. Multilingual embeddings and text reuse](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/MultiLingual-updated.ipynb)
 
 [3. RAG on historical data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/ImpressoRag.ipynb)
 
 [4. Exploring Event Detection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/EventDetectionGranularity.ipynb)
 
-[5. What about multimodality?](https://github.com/impresso/impresso-datalab-notebooks/wiki/link)
+[5. What about multimodality?](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/MultiModal.ipynb)
 
 
 ### 📝 General Documentation
