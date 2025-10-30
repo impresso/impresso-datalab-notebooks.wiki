@@ -32,7 +32,7 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 ### 📚 Workshop Notebooks
 [Introduction - A Quick Overview of the Impresso Embedding API](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/Impresso_Intro_Embedding_API.ipynb)
 
-[1. Connecting external data to Impresso](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/docking2impresso.ipynb)
+[1. Connecting external data to Impresso](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/Linking2impresso.ipynb)
 
 [2. Multilingual embeddings and text reuse](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/MultiLingual-updated.ipynb)
 
