@@ -14,6 +14,8 @@
     - [1_WS4_Impresso_Introduction](https://docs.google.com/presentation/d/1gMCzcG8qjaMZaVq_Ez7WbPg_2MWabr_gwkU2_7aGwH4/edit?slide=id.g38dd7ef33a4_0_922#slide=id.g38dd7ef33a4_0_922)
     - [2_WS4_Workshop_Instructions](https://docs.google.com/presentation/d/1fNPuKljJKqI2g0xhVhJbfjXcYdQLhwAgHpVmlCnnPOM/edit?slide=id.g39d5f99cfc3_1_138#slide=id.g39d5f99cfc3_1_138)
 
+- [**Workshop Groups overview**](https://docs.google.com/spreadsheets/d/1qghVEGljl2b7bsByEwohYNLsDm9fZ8ECe_M0Dgh0S04/edit?gid=0#gid=0)
+
 ### 🔧 Setup instructions
 Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
 
