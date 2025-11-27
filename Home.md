@@ -10,8 +10,7 @@
 
 - 🗓️ [Workshop Agenda](https://docs.google.com/document/d/1VD5z9V89RTWiRS8jb1K6k63o7EHYkJe4OeNs3QzlsWs/edit?tab=t.0)
 
-- **Workshop Slides**
-    - [CHR_ImpressoWorkshop](https://docs.google.com/presentation/d/1ylse0XyCMSMCKKpjYfXRSHkhPysVBt4Gpm5B5bfSp40/edit?usp=sharing)
+- 📹 [Workshop slides](https://docs.google.com/presentation/d/1ylse0XyCMSMCKKpjYfXRSHkhPysVBt4Gpm5B5bfSp40/edit?usp=sharing)
 
 ### 🔧 Setup instructions
 Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
