@@ -4,7 +4,7 @@
 
 ### Exploring potential uses of embeddings to advance the Impresso Web App and Datalab
 
-- ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/A5zbAp86) #ws4-embeddings and #ws4-embeddings-errors
+- ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/A5zbAp86) 
 
 - 💾 [Google drive](https://drive.google.com/drive/folders/1lr3tOkjL9cz5XVTIPzbfr31Ny_lH270D): slides & word documents for note keeping
 
