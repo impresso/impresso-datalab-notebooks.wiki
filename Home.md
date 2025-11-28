@@ -25,7 +25,8 @@ impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
 ```
 
 ### 📚 Workshop Notebooks
-[Insert notebook title](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/Impresso_Intro_Embedding_API.ipynb)
+[CHR_researchcase_feminism](https://colab.research.google.com/drive/1doxEbj2Zz8cOTzll0JXWsAloQkI11Oa5?usp=sharing#scrollTo=vOovoqCLbKcL)
+[Introduction to Impresso Embedding](https://github.com/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/Impresso_Intro_Embedding_API.ipynb)
 
 ### 📝 General Documentation
 - [Impresso Py](https://impresso.github.io/impresso-py/) 
