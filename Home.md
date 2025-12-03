@@ -21,7 +21,7 @@ https://dev.impresso-project.ch/datalab/token
 ```python
 from impresso import connect
 
-impresso_session = connect('https://dev.impresso-project.ch/public-api/v1')
+impresso = connect('https://dev.impresso-project.ch/public-api/v1')
 ```
 
 ### 📚 Workshop Notebooks
