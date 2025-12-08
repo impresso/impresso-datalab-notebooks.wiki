@@ -6,11 +6,11 @@
 
 - ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/A5zbAp86) 
 
-- 💾 [Google drive](https://drive.google.com/drive/folders/1lr3tOkjL9cz5XVTIPzbfr31Ny_lH270D): slides & word documents for note keeping
+- 💾 [Google drive](https://drive.google.com/drive/u/0/folders/1QW-KrNSa2FRrWDnXI_O81OlPogD3Icxy): slides & word documents for note keeping
 
-- 🗓️ [Workshop Agenda](https://docs.google.com/document/d/1VD5z9V89RTWiRS8jb1K6k63o7EHYkJe4OeNs3QzlsWs/edit?tab=t.0)
+- 🗓️ [Workshop Agenda](https://docs.google.com/document/d/1XVXhqTJIUyHwrdxGbKXeE6gFB8CuS4wmmFtdBafLM_I/edit?usp=drive_link)
 
-- 📹 [Workshop slides](https://docs.google.com/presentation/d/1ylse0XyCMSMCKKpjYfXRSHkhPysVBt4Gpm5B5bfSp40/edit?usp=sharing)
+- 📹 [Workshop slides](https://docs.google.com/presentation/d/1ylse0XyCMSMCKKpjYfXRSHkhPysVBt4Gpm5B5bfSp40/edit?usp=drive_link)
 
 ### 🔧 Setup instructions
 Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
@@ -33,4 +33,3 @@ impresso = connect('https://dev.impresso-project.ch/public-api/v1')
 - [Impresso Public API](https://dev.impresso-project.ch/public-api/v1/docs/) (*development* version) 
 - [Impresso Hugging Face](https://huggingface.co/impresso-project)
 
-### Further documentation
