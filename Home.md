@@ -11,15 +11,15 @@
 
 ## 🗓️ Workshop Agenda
 
-09:30-10:00: Introduction to Impresso Web App & Datalab
+09:30-10:30: Introduction to Impresso Web App & Datalab
 
 10:30-11:00: Presentation of the Research case and splitting in groups
 
-11:00-11:15: Short break
+11:00-11:30: Coffee break
 
-11:15-12:30: Working through the Research case
+11:30-12:45: Working through the Research case
 
-12:30-13:00: Group presentation of the research case results
+12:45-13:00: Group presentation of the research case results
 
 
 ## 🔧 Setup instructions
