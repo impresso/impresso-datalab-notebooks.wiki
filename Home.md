@@ -1,6 +1,6 @@
 # Impresso Datalab Workshop Wiki
 
-## CHR Impresso Workshop - Luxembourg, 12.12.2025
+## CHR Impresso Workshop - Luxembourg, 09.12.2025
 
 - ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/d6pUSPwV) 
 
