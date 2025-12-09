@@ -2,17 +2,27 @@
 
 ## CHR Impresso Workshop - Luxembourg, 12.12.2025
 
-### Exploring potential uses of embeddings to advance the Impresso Web App and Datalab
+- ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/d6pUSPwV) 
 
-- ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/A5zbAp86) 
-
-- 💾 [Google drive](https://drive.google.com/drive/u/0/folders/1QW-KrNSa2FRrWDnXI_O81OlPogD3Icxy): slides & word documents for note keeping
-
-- 🗓️ [Workshop Agenda](https://docs.google.com/document/d/1XVXhqTJIUyHwrdxGbKXeE6gFB8CuS4wmmFtdBafLM_I/edit?usp=drive_link)
+- 💾 [Word document for note keeping](https://docs.google.com/document/d/1HDUMu7TtPEGPl31VCMVWjcZAITF4USBUNznnksDX5vQ/edit?usp=sharing) 
 
 - 📹 [Workshop slides](https://docs.google.com/presentation/d/1ylse0XyCMSMCKKpjYfXRSHkhPysVBt4Gpm5B5bfSp40/edit?usp=drive_link)
 
-### 🔧 Setup instructions
+
+## 🗓️ Workshop Agenda
+
+09:30-10:00: Introduction to Impresso Web App & Datalab
+
+10:30-11:00: Presentation of the Research case and splitting in groups
+
+11:00-11:15: Short break
+
+11:15-12:30: Working through the Research case
+
+12:30-13:00: Group presentation of the research case results
+
+
+## 🔧 Setup instructions
 Please refer to the *development* platform of Impresso: https://dev.impresso-project.ch
 
 1. **Get your *development* Public API token**: log in with your *development* Impresso account and retrieve your token from:
