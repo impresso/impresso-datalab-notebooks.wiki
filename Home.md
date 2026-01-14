@@ -1,6 +1,6 @@
 # Impresso Datalab Workshop Wiki
 
-## Introducing the Impresso Web App - C²DH Training Trading Zones
+## Introducing the Impresso Web App - C²DH Training Trading Zones, 20.01.2026
 
 10:00 - 10:10: Welcome and introductions
 
@@ -17,5 +17,17 @@
 11:30 - 11:45: The machines behind Impresso - an overview of our models
  
 11:45 - 12:00 Wrap-up and feedback
+
+### 📚 Workshop resources
+- [Impresso challenges]()
+- [Model 1 - Named Entity Recognition](https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition)
+- [Model 2 - Optical Character Recognition (OCR) Quality Assessment Demo](https://huggingface.co/spaces/impresso-project/ocrqa-demo)
+- [Model 3 - Solr Normalization Pipeline Demo](https://huggingface.co/spaces/impresso-project/solr-normalization-demo)
+### 📝 General Documentation
+- Impresso Web App: https://impresso-project.ch/app/
+- Impresso Datalab: https://impresso-project.ch/datalab/
+- Impresso project Website: https://impresso-project.ch/
+- Impresso HuggingFace: https://huggingface.co/impresso-project
+
 
 
