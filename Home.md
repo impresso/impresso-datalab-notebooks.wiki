@@ -19,7 +19,7 @@
 11:45 - 12:00 Wrap-up and feedback
 
 ### 📚 Workshop resources
-- [Impresso challenges]()
+- [Impresso challenges](https://drive.google.com/file/d/1_ofDuE0arrcvykYNqiDHcDes5-ZEmG-O/view?usp=sharing)
 - [Model 1 - Named Entity Recognition](https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition)
 - [Model 2 - Optical Character Recognition (OCR) Quality Assessment Demo](https://huggingface.co/spaces/impresso-project/ocrqa-demo)
 - [Model 3 - Solr Normalization Pipeline Demo](https://huggingface.co/spaces/impresso-project/solr-normalization-demo)
