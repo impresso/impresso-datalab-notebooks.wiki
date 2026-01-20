@@ -18,6 +18,8 @@
  
 11:45 - 12:00 Wrap-up and feedback
 
+[FEEDBACK FORM](https://docs.google.com/forms/d/e/1FAIpQLScEBAAe4qwC5cetW0ZSMB8H7UlTCuytHGdtRV6wMhHVEUkZyw/viewform?usp=sharing&ouid=115307664821510977217)
+
 ### 📚 Workshop resources
 - [Impresso challenges](https://drive.google.com/file/d/1_ofDuE0arrcvykYNqiDHcDes5-ZEmG-O/view?usp=sharing)
 - [Model 1 - Named Entity Recognition](https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition)
