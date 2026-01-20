@@ -4,7 +4,7 @@
 
 10:00 - 10:10: Welcome and introductions
 
-10:10 - 10:15: The Impresso project at a glance 
+10:10 - 10:15: The Impresso project 
 
 10:15 - 10:30: A gentle introduction to the Impresso Web App with Impresso challenges
 
