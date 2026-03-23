@@ -14,6 +14,9 @@
 ## Workshop resources
 - [Notebook on retrieval with embedded texts](https://colab.research.google.com/drive/1QeJOzmvuBkRBDytjEgHIXKLQisXhfN7L)
 - [Notebook on retrieval with embedded images](https://colab.research.google.com/drive/1doxEbj2Zz8cOTzll0JXWsAloQkI11Oa5)
+- [Notebook on Impresso models demo](https://colab.research.google.com/drive/1eLMvwWgLiEFsF4uiAKcfpl9tPikc4i6O?usp=sharing)
+
+### Models demo
 - [Model 1 - Named Entity Recognition](https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition)
 - [Model 2 - Optical Character Recognition (OCR) Quality Assessment Demo](https://huggingface.co/spaces/impresso-project/ocrqa-demo)
 - [Model 3 - Solr Normalization Pipeline Demo](https://huggingface.co/spaces/impresso-project/solr-normalization-demo)
