@@ -1,8 +1,10 @@
 ## General programme
 
-9:30-9:50: Introduction to Impresso Datalab
+9:30-9:40: Introduction to Impresso Datalab
 
-9:50-10:20: Demo of Notebooks on embeddings
+9:40-10:10: Demo of Notebooks on embeddings
+
+10:10-10:20: Q&A
 
 10:20-10:50: Demo of Impresso's models in Datalab
 
