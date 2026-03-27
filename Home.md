@@ -14,11 +14,11 @@ Each page is dedicated to an event organised by Impresso, and contains the neces
 
 ### 📻 Previous workshops
 
-- [WS4 ‐ Embeddings ‐ Luxembourg, 30‐31.10.2025](https://github.com/impresso/impresso-datalab-notebooks/wiki/WS4-%E2%80%90-Embeddings-%E2%80%90-Luxembourg,-30%E2%80%9031.10.2025)
+- [C²DH Training Trading Zones ‐ Introducing the Impresso Datalab ‐ 24.03.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/C%C2%B2DH-Training-Trading-Zones-%E2%80%90-Introducing-the-Impresso-Datalab-%E2%80%90-24.03.2026)
 - [Introducing the Impresso Web App ‐ C²DH Training Trading Zones, 20.01.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Introducing-the-Impresso-Web-App-%E2%80%90-C%C2%B2DH-Training-Trading-Zones,-20.01.2026)
 - [MAS-ALIS Impresso Presentation - Lausanne, 23.01.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Impresso-Presentation-at-MA%E2%80%90ALIS)
-- [C²DH Training Trading Zones ‐ Introducing the Impresso Datalab ‐ 24.03.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/C%C2%B2DH-Training-Trading-Zones-%E2%80%90-Introducing-the-Impresso-Datalab-%E2%80%90-24.03.2026)
 - [CHR Impresso Workshop - Luxembourg, 09.12.2025](https://github.com/impresso/impresso-datalab-notebooks/wiki/CHR-Impresso-Workshop)
+- [WS4 ‐ Embeddings ‐ Luxembourg, 30‐31.10.2025](https://github.com/impresso/impresso-datalab-notebooks/wiki/WS4-%E2%80%90-Embeddings-%E2%80%90-Luxembourg,-30%E2%80%9031.10.2025)
 
 
 
