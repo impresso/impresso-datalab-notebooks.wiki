@@ -4,7 +4,7 @@ This wiki provides access to Impresso workshops and training resources.
 Each page is dedicated to an event organised by Impresso, and contains the necessary materials, agenda and instructions to participants.  
 
 ### 🔎 Upcoming workshop
-- [DH Benelux 2026]
+- [DH Benelux 2026 - 2 June 2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/DH-Benelux-2026-%E2%80%90-Maastricht-2-June-2026)
 
 ### 📝 General Documentation & Resources
 - Impresso Notebook on multimodal embeddings: [link to Google Colab](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb)
