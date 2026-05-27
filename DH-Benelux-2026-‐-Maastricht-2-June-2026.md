@@ -10,13 +10,13 @@
 ## 🗓️ Workshop Agenda
 14:00 - 14:30: Introduction to Impresso Web App & Datalab
 
-14:30 - 15:15: Exploring search potential with embeddings via Web App & Datalab
+14:30 - 15:00: Exploring search potential with embeddings via Web App & Datalab
 
-15:15 – 15:30: Coffee break
+15:00 – 15:30: Coffee break
 
-15:30 - 16:15: Interpreting results 
+15:30 - 16:30: Interpreting results 
 
-16:15 - 17:00: Final discussion on the value of embeddings for navigating digitised collections
+16:30 - 17:00: Final discussion on the value of embeddings for navigating digitised collections
 
 ## 🔧 Setup instructions
 Please refer to the Impresso Datalab: https://impresso-project.ch/datalab/
