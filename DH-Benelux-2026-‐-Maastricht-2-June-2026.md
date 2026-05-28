@@ -1,10 +1,6 @@
 # Impresso Datalab: Embedding Newspapers for Multimodal and Multilingual Data Analysis
 
-- ☎️ 🪲 For communication and bugs, join our [Discord channels](https://discord.gg/d6pUSPwV) 
-
-- 💾 [Word document for note keeping](https://docs.google.com/document/d/1HDUMu7TtPEGPl31VCMVWjcZAITF4USBUNznnksDX5vQ/edit?usp=sharing) 
-
-- 📹 [Workshop slides](https://docs.google.com/presentation/d/1ylse0XyCMSMCKKpjYfXRSHkhPysVBt4Gpm5B5bfSp40/edit?usp=drive_link)
+[Workshop materials](https://drive.google.com/drive/folders/17nU9Zr5JPBfMtnQCTEysWbE581Wfryvj?usp=drive_link)
 
 
 ## 🗓️ Workshop Agenda
