@@ -29,10 +29,6 @@ from impresso import connect
 client = connect()
 ```
 
-### 📚 Workshop Notebooks
-- [NB1](ADD LINK)
-- [NB2](ADD LINK)
-
 ### 📝 General Documentation
 - [Impresso Py](https://impresso.github.io/impresso-py/) 
 - [Impresso Public API](https://impresso-project.ch/public-api/v1/docs/) 
