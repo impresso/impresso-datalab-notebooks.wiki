@@ -39,8 +39,10 @@ client = connect()
 
 ## 📚 Web App activity 
 
+Impresso Web App: https://impresso-project.ch/app/
+
 1. Create a collection
-- Create a collection and named using your name
+- Create a collection using your name as title 
 - Search for articles that are representative of the theme you want to study
 - Add relevant articles to your personal collection
 2. Search for similar articles
