@@ -4,7 +4,7 @@ This wiki provides access to Impresso workshops and training resources.
 Each page is dedicated to an event organised by Impresso, and contains the necessary materials, agenda and instructions to participants.  
 
 ### 🔎 Upcoming workshop
-- [DH Benelux 2026 - 02.06.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/DH-Benelux-2026-%E2%80%90-Maastricht-2-June-2026)
+- [ADHO DH2026 - 27.07.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/DH-Benelux-2026-%E2%80%90-Maastricht-2-June-2026)
 
 ### 📝 General Documentation & Resources
 - Impresso Notebook on multimodal embeddings: [link to Google Colab](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb)
@@ -14,7 +14,7 @@ Each page is dedicated to an event organised by Impresso, and contains the neces
 - Impresso HuggingFace: https://huggingface.co/impresso-project
 
 ### 📻 Previous workshops
-
+- [DH Benelux 2026 - 02.06.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/DH-Benelux-2026-%E2%80%90-Maastricht-2-June-2026)
 - [C²DH Training Trading Zones ‐ Introducing the Impresso Datalab ‐ 24.03.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/C%C2%B2DH-Training-Trading-Zones-%E2%80%90-Introducing-the-Impresso-Datalab-%E2%80%90-24.03.2026)
 - [Introducing the Impresso Web App ‐ C²DH Training Trading Zones, 20.01.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Introducing-the-Impresso-Web-App-%E2%80%90-C%C2%B2DH-Training-Trading-Zones,-20.01.2026)
 - [MAS-ALIS Impresso Presentation - Lausanne, 23.01.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Impresso-Presentation-at-MA%E2%80%90ALIS)
