@@ -52,7 +52,7 @@ client = connect()
 ## 📝 General Documentation
 - [Impresso project website](https://impresso-project.ch/)
 - [Impresso FAQ](https://impresso-project.ch/app/faq)
-- [Impresso Py](https://impresso.github.io/impresso-py/) 
+- [Impresso Python library](https://impresso.github.io/impresso-py/) 
 - [Impresso Public API](https://impresso-project.ch/public-api/v1/docs/) 
 - [Impresso Hugging Face](https://huggingface.co/impresso-project)
 
