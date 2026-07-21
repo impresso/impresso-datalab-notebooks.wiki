@@ -19,25 +19,7 @@ Time | Activities
 16:30 – 18:00 | Wrap-up discussion: value and limitations of embeddings + Survey
 </div><br /></b>
 
-## 🔧 Setup instructions
-Please refer to the Impresso Datalab: https://impresso-project.ch/datalab/
-
-1. **Get your Public API token**: log in with your Impresso account and retrieve your token from:
-https://impresso-project.ch/datalab/token
-2. **Connect to the Public API**: 
-```python
-!pip install impresso
-from impresso import connect
-client = connect()
-```
-
-### 📝 General Documentation
-- [Impresso Py](https://impresso.github.io/impresso-py/) 
-- [Impresso Public API](https://impresso-project.ch/public-api/v1/docs/) 
-- [Impresso Hugging Face](https://huggingface.co/impresso-project)
-
-
-## 📚 Web App activity 
+## :newspaper: Web App activity 
 
 Impresso Web App: https://impresso-project.ch/app/
 
@@ -54,4 +36,25 @@ Impresso Web App: https://impresso-project.ch/app/
 - Do you think embedding-based search can be useful in your own research? 
 - How does it differ from keyword search? 
 - Are there cases where keywords and facets remain more efficient to search for documents? 
+
+## 🔧 Datalab setup instructions
+Please refer to the Impresso Datalab: https://impresso-project.ch/datalab/
+
+1. **Get your Public API token**: log in with your Impresso account and retrieve your token from:
+https://impresso-project.ch/datalab/token
+2. **Connect to the Public API**: 
+```python
+!pip install impresso
+from impresso import connect
+client = connect()
+```
+
+## 📝 General Documentation
+- [Impresso FAQ](https://impresso-project.ch/app/faq)
+- [Impresso Py](https://impresso.github.io/impresso-py/) 
+- [Impresso Public API](https://impresso-project.ch/public-api/v1/docs/) 
+- [Impresso Hugging Face](https://huggingface.co/impresso-project)
+
+
+
  
