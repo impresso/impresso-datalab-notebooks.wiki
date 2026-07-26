@@ -12,9 +12,9 @@ Time | Activities
 -- | --
 09:00 – 10:30 | Introductions + Introduction to Impresso Project + Set the goal for the day
 10:30 – 11:00 | ☕ Coffee Break
-11:00 – 12:30 | Embeddings through the Web App: Introduction to the Impresso Web App + Hands-on activity 
+11:00 – 12:30 | Introduction to the Impresso Web App + Hands-on activity on embeddings 
 12:30 – 14:00 | 🍽️ Lunch
-14:00 – 15:30 | Embeddings through the Datalab: Introduction to the Impresso Datalab + Experimenting with embeddings through notebooks 
+14:00 – 15:30 | Introduction to the Impresso Datalab + Experimenting with cross-lingual and multimodal search through codebooks 
 15:30 – 16:30 | ☕ Coffee Break
 16:30 – 18:00 | Wrap-up discussion: value and limitations of embeddings + Survey
 </div><br /></b>
