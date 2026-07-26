@@ -31,23 +31,25 @@ Impresso Web App: https://impresso-project.ch/app/
 - Choose one of the articles in your collection and search for similar articles using embeddings
 - Read through the six outputs and document your results (add to spreadsheet: content item id and url)
 - Explain in a few words why you think these articles are similar
-3. Reflection 
-- How does the embedding model understand similarity? 
-- Do you think embedding-based search can be useful in your own research? 
-- How does it differ from keyword search? 
-- Are there cases where keywords and facets remain more efficient to search for documents? 
 
-## 🔧 Datalab setup instructions
-Please refer to the Impresso Datalab: https://impresso-project.ch/datalab/
+## 🔧 Impresso Datalab activity
 
 1. **Get your Public API token**: log in with your Impresso account and retrieve your token from:
 https://impresso-project.ch/datalab/token
+
 2. **Connect to the Public API**: 
 ```python
 !pip install impresso
 from impresso import connect
 client = connect()
 ```
+
+3. Reflection 
+- 
+How does the embedding model understand similarity? 
+- Do you think embedding-based search can be useful in your own research? 
+- How does it differ from keyword search? 
+- Are there cases where keywords and facets remain more efficient to search for documents? 
 
 ## 📝 General Documentation
 - [Impresso project website](https://impresso-project.ch/)
