@@ -45,11 +45,10 @@ client = connect()
 ```
 
 3. Reflection 
-- 
-How does the embedding model understand similarity? 
-- Do you think embedding-based search can be useful in your own research? 
+- Is cross-lingual embeddings useful to your research case?
+- Is multimodal embeddings useful to your research case?
 - How does it differ from keyword search? 
-- Are there cases where keywords and facets remain more efficient to search for documents? 
+- Would you use embeddings to retrieve documents for your research?
 
 ## 📝 General Documentation
 - [Impresso project website](https://impresso-project.ch/)
