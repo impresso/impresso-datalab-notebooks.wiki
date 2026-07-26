@@ -23,11 +23,12 @@ Time | Activities
 
 Impresso Web App: https://impresso-project.ch/app/
 
-1. Create a collection
+1. **Create a collection**
 - Create a collection using your name as title 
 - Search for articles that are representative of the theme you want to study
 - Add relevant articles to your personal collection
-2. Search for similar articles
+
+2. **Search for similar articles**
 - Choose one of the articles in your collection and search for similar articles using embeddings
 - Read through the six outputs and document your results (add to spreadsheet: content item id and url)
 - Explain in a few words why you think these articles are similar
