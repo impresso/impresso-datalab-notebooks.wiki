@@ -44,9 +44,9 @@ from impresso import connect
 client = connect()
 ```
 
-3. Reflection 
-- Is cross-lingual embeddings useful to your research case?
-- Is multimodal embeddings useful to your research case?
+3. **Reflection**
+- Is cross-lingual embeddings useful to your research?
+- Is multimodal embeddings useful to your research?
 - How does it differ from keyword search? 
 - Would you use embeddings to retrieve documents for your research?
 
