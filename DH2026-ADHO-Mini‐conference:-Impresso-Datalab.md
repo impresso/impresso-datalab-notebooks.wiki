@@ -57,7 +57,7 @@ client = connect()
 - [Impresso Python library](https://impresso.github.io/impresso-py/) 
 - [Impresso Public API](https://impresso-project.ch/public-api/v1/docs/) 
 - [Impresso Hugging Face](https://huggingface.co/impresso-project)
-
+- [Impresso LREC2026](https://infoscience.epfl.ch/entities/publication/a60d46fb-c2b2-4aed-9c13-dbacb2053596)
 
 
  
