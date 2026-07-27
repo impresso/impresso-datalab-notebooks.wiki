@@ -1,5 +1,7 @@
 # Impresso Datalab: Embedding Newspapers and Radio Archives for Multimodal and Multilingual Data Analysis
 
+### :mag: Feedback survey: https://docs.google.com/forms/d/e/1FAIpQLSepd0TflB_pC_Bxzf5BpFPcNiwbGs54Q-IXW69wc2s3Nz13Uw/viewform
+
 ## 📚 Workshop materials
 💾 [Google drive](https://drive.google.com/drive/folders/1N5BpAkCbSJio3ljpbhCPO7hrQpb0P810?usp=sharing)
 
