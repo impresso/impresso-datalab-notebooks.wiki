@@ -2,7 +2,7 @@
 
 ### :mag: Feedback survey: (to be added)
 
-## 📚 Workshop materials
+## 📚 Workshop materials (to be created)
 💾 [Google drive](https://drive.google.com/drive/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg?usp=drive_link)
 
 🎥 [Presentation](https://docs.google.com/presentation/d/1WzesoJLj0oSdkZkwxDbkNsbj_7Oq7EpCni3K1g-_XuQ/edit?usp=sharing)
