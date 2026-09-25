@@ -1,9 +1,9 @@
 # Impresso Datalab: Embedding Newspapers and Radio Archives for Multimodal and Multilingual Data Analysis
 
 ## 📚 Workshop materials (to be added)
-💾 [Google drive](https://drive.google.com/drive/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg?usp=drive_link)
+💾 [Google drive]()
 
-🎥 [Presentation](https://docs.google.com/presentation/d/1WzesoJLj0oSdkZkwxDbkNsbj_7Oq7EpCni3K1g-_XuQ/edit?usp=sharing)
+🎥 [Presentation]()
 
 ## Datathon Programme
 
