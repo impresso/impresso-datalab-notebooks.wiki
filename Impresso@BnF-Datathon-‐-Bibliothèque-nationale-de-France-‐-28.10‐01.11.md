@@ -13,11 +13,11 @@
 
 ### Day 1
 
-> **Objective:** Introduction to the Impresso project and the BnF Datalab
+🎯 Introduction to the Impresso project and the BnF Datalab
 
 #### Morning session (plenary – 3h15)
 
-> **Objective:** At the end of the session, participants know the BnF/Impresso data and tools well, have all necessary information, and can connect/login.
+🎯 At the end of the session, participants know the BnF/Impresso data and tools well, have all necessary information, and can connect/login.
 
 <table>
   <tr>
@@ -37,7 +37,7 @@
 
 #### Afternoon session (plenary & groups)
 
-> **Objective:** At the end of the session, participants know what they will work on, where to start, and have an idea of how to proceed.
+🎯 At the end of the session, participants know what they will work on, where to start, and have an idea of how to proceed.
 
 <table>
   <tr>
@@ -56,7 +56,7 @@
 
 ### Day 2
 
-> **Objective:** Group work on research questions / experiments. Organisers support the groups, answering and collecting questions.
+🎯 Group work on research questions / experiments. Organisers support the groups, answering and collecting questions.
 
 #### Morning session
 
@@ -93,7 +93,7 @@
 
 ### Day 3
 
-> **Objective:** Working with data and preparing presentations
+🎯 Working with data and preparing presentations
 
 #### Morning session
 
