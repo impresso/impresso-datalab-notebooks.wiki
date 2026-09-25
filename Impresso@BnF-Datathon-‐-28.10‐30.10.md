@@ -13,7 +13,7 @@
 
 🎯 Introduction to the Impresso project and the BnF Datalab
 
-### Morning session (plenary – 3h15)
+### Morning session 
 
 🎯 At the end of the session, participants know the BnF/Impresso data and tools well, have all necessary information, and can connect/login.
 
@@ -33,7 +33,7 @@
   <tr><td>12:45–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
 </table>
 
-### Afternoon session (plenary & groups)
+### Afternoon session 
 
 🎯 At the end of the session, participants know what they will work on, where to start, and have an idea of how to proceed.
 
