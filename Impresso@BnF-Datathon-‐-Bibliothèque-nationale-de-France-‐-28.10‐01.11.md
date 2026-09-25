@@ -1,57 +1,131 @@
 # Impresso Datalab: Embedding Newspapers and Radio Archives for Multimodal and Multilingual Data Analysis
 
-### :mag: Feedback survey: (to be added)
-
-## 📚 Workshop materials (to be created)
+## 📚 Workshop materials (to be added)
 💾 [Google drive](https://drive.google.com/drive/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg?usp=drive_link)
 
 🎥 [Presentation](https://docs.google.com/presentation/d/1WzesoJLj0oSdkZkwxDbkNsbj_7Oq7EpCni3K1g-_XuQ/edit?usp=sharing)
 
+## Datathon Programme
 
-## 🗓️ Workshop Agenda (to be modified)
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f31c5d1b-7fff-1a05-d86b-74992d0a0617"><div dir="ltr" style="margin-left:0pt;" align="left">
-Time | Activities
--- | --
-09:00 – 10:30 | Introductions + Introduction to Impresso Project + Set the goal for the day
-10:30 – 11:00 | ☕ Coffee Break
-11:00 – 12:30 | Introduction to the Impresso Web App + Hands-on activity on embeddings 
-12:30 – 14:00 | 🍽️ Lunch
-14:00 – 15:30 | Introduction to the Impresso Datalab + Experimenting with cross-lingual and multimodal search through codebooks 
-15:30 – 16:00 | ☕ Coffee Break
-16:00 – 17:00 | Wrap-up discussion: value and limitations of embeddings + Survey
-</div><br /></b>
+📍 Bibliothèque nationale de France, site François Mitterrand, salle X – BnF Datalab
 
-## :newspaper: Web App activity 
+---
 
-Impresso Web App: https://impresso-project.ch/app/
+### Day 1
 
-1. **Create a collection**
-- Create a collection using your name as title 
-- Search for articles that are representative of the theme you want to study
-- Add relevant articles to your personal collection
+> **Objective:** Introduction to the Impresso project and the BnF Datalab
 
-2. **Search for similar articles**
-- Choose one of the articles in your collection and search for similar articles using embeddings
-- Read through the six outputs and document your results (add to spreadsheet: content item id and url)
-- Explain in a few words why you think these articles are similar
+#### Morning session (plenary – 3h15)
 
-## 🔧 Impresso Datalab activity
+> **Objective:** At the end of the session, participants know the BnF/Impresso data and tools well, have all necessary information, and can connect/login.
 
-1. **Get your Public API token**: log in with your Impresso account and retrieve your token from:
-https://impresso-project.ch/datalab/token
+<table>
+  <tr>
+    <th width="250">Time</th>
+    <th width="350">Activity</th>
+    <th width="150">Details</th>
+  </tr>
+  <tr><td>09:00–09:30</td><td>Arrival of participants</td><td></td></tr>
+  <tr><td>09:30–10:25</td><td>Presentations from the Impresso project and BnF Datalab</td><td>ME / SC / PC / AJ / BnF</td></tr>
+  <tr><td>10:30–10:45</td><td>Creating and managing access to the Impresso Web App</td><td>C2DH</td></tr>
+  <tr><td>10:45–11:15</td><td>Introduction to the Impresso Web App</td><td>C2DH</td></tr>
+  <tr><td>11:15–11:45</td><td>☕ T-break!</td><td></td></tr>
+  <tr><td>11:45–12:15</td><td>Introduction to the Impresso Datalab, including embeddings</td><td>C2DH</td></tr>
+  <tr><td>12:15–12:45</td><td>Introduction to the Datathon’s agenda and research themes: <em>“digital colonial history”</em> / challenges</td><td>C2DH</td></tr>
+  <tr><td>12:45–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
+</table>
 
-2. **Connect to the Public API**: 
-```python
-!pip install impresso
-from impresso import connect
-client = connect()
-```
+#### Afternoon session (plenary & groups)
 
-3. **Reflection**
-- Is cross-lingual embeddings useful to your research?
-- Is multimodal embeddings useful to your research?
-- How does it differ from keyword search? 
-- Would you use embeddings to retrieve documents for your research?
+> **Objective:** At the end of the session, participants know what they will work on, where to start, and have an idea of how to proceed.
+
+<table>
+  <tr>
+    <th width="250">Time</th>
+    <th width="350">Activity</th>
+    <th width="150">Details</th>
+  </tr>
+  <tr><td>14:00–15:00</td><td>Demo of the Datalab and Web App</td><td>Group work</td></tr>
+  <tr><td>15:00–15:30</td><td>☕ T-break!</td><td></td></tr>
+  <tr><td>15:30–17:00</td><td>Defining each group’s project tasks and timeline</td><td>Group work</td></tr>
+  <tr><td>17:00–17:30</td><td>Round-table of each project’s high-level goals and composition</td><td>Plenary</td></tr>
+  <tr><td>17:30</td><td>🏁 End of Day 1</td><td></td></tr>
+</table>
+
+---
+
+### Day 2
+
+> **Objective:** Group work on research questions / experiments. Organisers support the groups, answering and collecting questions.
+
+#### Morning session
+
+<table>
+  <tr>
+    <th width="250">Time</th>
+    <th width="350">Activity</th>
+    <th width="150">Details</th>
+  </tr>
+  <tr><td>09:00–09:30</td><td>Welcome back!</td><td></td></tr>
+  <tr><td>09:30–10:45</td><td>Groups’ sessions</td><td>Group work</td></tr>
+  <tr><td>10:45–11:15</td><td>☕ T-break!</td><td></td></tr>
+  <tr><td>11:15–12:30</td><td>Groups’ sessions</td><td>Group work</td></tr>
+  <tr><td>12:30–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
+</table>
+
+#### Afternoon session
+
+<table>
+  <tr>
+    <th width="250">Time</th>
+    <th width="350">Activity</th>
+    <th width="150">Details</th>
+  </tr>
+  <tr><td>14:00–14:45</td><td>Recap and discussion of challenges, merging cross-cutting issues with other groups</td><td>Plenary</td></tr>
+  <tr><td>14:45–15:45</td><td>Groups’ sessions</td><td>Group work</td></tr>
+  <tr><td>15:45–16:15</td><td>☕ T-break!</td><td></td></tr>
+  <tr><td>16:15–17:30</td><td>Groups’ sessions</td><td>Group work</td></tr>
+  <tr><td>17:30–18:00</td><td>Day 2 recap, Q&amp;A, introduction to the Day 3 programme</td><td>Plenary</td></tr>
+  <tr><td>18:00</td><td>🏁 End of Day 2</td><td></td></tr>
+</table>
+
+---
+
+### Day 3
+
+> **Objective:** Working with data and preparing presentations
+
+#### Morning session
+
+<table>
+  <tr>
+    <th width="250">Time</th>
+    <th width="350">Activity</th>
+    <th width="150">Details</th>
+  </tr>
+  <tr><td>09:00–09:30</td><td>Welcome back!</td><td></td></tr>
+  <tr><td>09:30–11:00</td><td>Groups’ sessions</td><td>Group work</td></tr>
+  <tr><td>11:00–11:30</td><td>☕ T-break!</td><td></td></tr>
+  <tr><td>11:30–12:30</td><td>Groups’ presentation preparation</td><td>Group work</td></tr>
+  <tr><td>12:30–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
+</table>
+
+#### Afternoon session
+
+<table>
+  <tr>
+    <th width="250">Time</th>
+    <th width="350">Activity</th>
+    <th width="150">Details</th>
+  </tr>
+  <tr><td>14:00–16:00</td><td>Groups’ presentations and feedback</td><td>Plenary</td></tr>
+  <tr><td>16:00–16:30</td><td>☕ T-break</td><td>Feedback on tools/data</td></tr>
+  <tr><td>16:30–17:30</td><td>Conclusion of the Datathon</td><td>Plenary</td></tr>
+  <tr><td>17:30</td><td>🏁 End of the Datathon</td><td></td></tr>
+</table>
+
+
+## :mag: Feedback survey: (to be added)
 
 ## 📝 General Documentation
 - [Impresso project website](https://impresso-project.ch/)
