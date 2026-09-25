@@ -1,4 +1,6 @@
 # Impresso Datalab: Embedding Newspapers and Radio Archives for Multimodal and Multilingual Data Analysis
+📍 Bibliothèque nationale de France, site François Mitterrand, salle X – BnF Datalab
+📆 28-30 October 2026
 
 ## 📚 Workshop materials (to be added)
 💾 [Google drive]()
@@ -7,11 +9,7 @@
 
 ## Datathon Programme
 
-📍 Bibliothèque nationale de France, site François Mitterrand, salle X – BnF Datalab
-
----
-
-### Day 1
+### Wednesday 28 october
 
 🎯 Introduction to the Impresso project and the BnF Datalab
 
@@ -54,7 +52,7 @@
 
 ---
 
-### Day 2
+### Thursday 29 october
 
 🎯 Group work on research questions / experiments. Organisers support the groups, answering and collecting questions.
 
@@ -91,7 +89,7 @@
 
 ---
 
-### Day 3
+### Friday 30 october
 
 🎯 Working with data and preparing presentations
 
