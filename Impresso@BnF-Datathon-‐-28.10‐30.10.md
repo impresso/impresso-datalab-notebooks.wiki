@@ -7,7 +7,7 @@
 
 🎥 [Presentation]()
 
-# Datathon Programme
+# Datathon programme
 
 ## Wednesday 28 october
 
@@ -125,7 +125,7 @@
 
 # :mag: Feedback survey: (to be added)
 
-# 📝 General Documentation
+# 📝 General documentation
 - [Impresso project website](https://impresso-project.ch/)
 - [Impresso FAQ](https://impresso-project.ch/app/faq)
 - [Impresso Python library](https://impresso.github.io/impresso-py/) 
