@@ -1,20 +1,19 @@
-# Impresso Datalab: Embedding Newspapers and Radio Archives for Multimodal and Multilingual Data Analysis
 📍 Bibliothèque nationale de France, site François Mitterrand, salle X – BnF Datalab
 
 📆 28-30 October 2026
 
-## 📚 Workshop materials (to be added)
+# 📚 Workshop materials (to be added)
 💾 [Google drive]()
 
 🎥 [Presentation]()
 
-## Datathon Programme
+# Datathon Programme
 
-### Wednesday 28 october
+## Wednesday 28 october
 
 🎯 Introduction to the Impresso project and the BnF Datalab
 
-#### Morning session (plenary – 3h15)
+### Morning session (plenary – 3h15)
 
 🎯 At the end of the session, participants know the BnF/Impresso data and tools well, have all necessary information, and can connect/login.
 
@@ -34,7 +33,7 @@
   <tr><td>12:45–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
 </table>
 
-#### Afternoon session (plenary & groups)
+### Afternoon session (plenary & groups)
 
 🎯 At the end of the session, participants know what they will work on, where to start, and have an idea of how to proceed.
 
@@ -53,11 +52,11 @@
 
 ---
 
-### Thursday 29 october
+## Thursday 29 october
 
 🎯 Group work on research questions / experiments. Organisers support the groups, answering and collecting questions.
 
-#### Morning session
+### Morning session
 
 <table>
   <tr>
@@ -72,7 +71,7 @@
   <tr><td>12:30–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
 </table>
 
-#### Afternoon session
+### Afternoon session
 
 <table>
   <tr>
@@ -90,11 +89,11 @@
 
 ---
 
-### Friday 30 october
+## Friday 30 october
 
 🎯 Working with data and preparing presentations
 
-#### Morning session
+### Morning session
 
 <table>
   <tr>
@@ -109,7 +108,7 @@
   <tr><td>12:30–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
 </table>
 
-#### Afternoon session
+### Afternoon session
 
 <table>
   <tr>
@@ -124,9 +123,9 @@
 </table>
 
 
-## :mag: Feedback survey: (to be added)
+# :mag: Feedback survey: (to be added)
 
-## 📝 General Documentation
+# 📝 General Documentation
 - [Impresso project website](https://impresso-project.ch/)
 - [Impresso FAQ](https://impresso-project.ch/app/faq)
 - [Impresso Python library](https://impresso.github.io/impresso-py/) 
