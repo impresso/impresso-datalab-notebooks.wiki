@@ -1,5 +1,6 @@
 # Impresso Datalab: Embedding Newspapers and Radio Archives for Multimodal and Multilingual Data Analysis
 📍 Bibliothèque nationale de France, site François Mitterrand, salle X – BnF Datalab
+
 📆 28-30 October 2026
 
 ## 📚 Workshop materials (to be added)
