@@ -24,12 +24,12 @@
     <th width="150">Details</th>
   </tr>
   <tr><td>09:00–09:30</td><td>Arrival of participants</td><td></td></tr>
-  <tr><td>09:30–10:25</td><td>Presentations from the Impresso project and BnF Datalab</td><td>ME / SC / PC / AJ / BnF</td></tr>
+  <tr><td>09:30–10:25</td><td>Presentations from the Impresso project and BnF Datalab</td><td>Impresso team/BnF</td></tr>
   <tr><td>10:30–10:45</td><td>Creating and managing access to the Impresso Web App</td><td>C2DH</td></tr>
   <tr><td>10:45–11:15</td><td>Introduction to the Impresso Web App</td><td>C2DH</td></tr>
   <tr><td>11:15–11:45</td><td>☕ T-break!</td><td></td></tr>
   <tr><td>11:45–12:15</td><td>Introduction to the Impresso Datalab, including embeddings</td><td>C2DH</td></tr>
-  <tr><td>12:15–12:45</td><td>Introduction to the Datathon’s agenda and research themes: <em>“digital colonial history”</em> / challenges</td><td>C2DH</td></tr>
+  <tr><td>12:15–12:45</td><td>Introduction to the Datathon’s agenda and research themes/challenges</td><td>C2DH</td></tr>
   <tr><td>12:45–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
 </table>
 
