@@ -4,7 +4,7 @@ This wiki provides access to Impresso workshops and training resources.
 Each page is dedicated to an event organised by Impresso, and contains the necessary materials, agenda and instructions to participants.  
 
 ### 🔎 Upcoming workshop
-- [Impresso@BnF Datathon ‐ Bibliothèque nationale de France ‐ 28.10‐01.11](https://github.com/impresso/impresso-datalab-notebooks/wiki/Impresso@BnF-Datathon-%E2%80%90-Biblioth%C3%A8que-nationale-de-France-%E2%80%90-28.10%E2%80%9001.11)
+- [Impresso@BnF Datathon ‐ Bibliothèque nationale de France ‐ 28.10‐01.11](https://github.com/impresso/impresso-datalab-notebooks/wiki/Impresso@BnF-Datathon)
 
 ### 📝 General Documentation & Resources
 - Impresso Notebook on multimodal embeddings: [link to Google Colab](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb)
