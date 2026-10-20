@@ -1,4 +1,4 @@
-📍 Bibliothèque nationale de France, site François Mitterrand, salle X – BnF Datalab
+📍 Bibliothèque nationale de France, site François Mitterrand, salle 70.
 
 📆 28-30 October 2026
 
