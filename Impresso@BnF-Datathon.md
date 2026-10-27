@@ -2,10 +2,8 @@
 
 📆 28-30 October 2026
 
-# 📚 Workshop materials (to be added)
-💾 [Google drive]()
-
-🎥 [Presentation]()
+# 📚 Workshop materials
+💾 [Google drive](https://drive.google.com/drive/u/0/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg)
 
 # Datathon programme
 
@@ -126,7 +124,8 @@
 </table>
 
 
-# :mag: Feedback survey: (to be added)
+# Feedback
+:mag: [Feedback survey](https://docs.google.com/forms/d/e/1FAIpQLSeIe6x0iay9UQKJh7_DxH-Oyfc0El7Nc1sku6MeQNDETn_juQ/viewform)
 
 # 📝 General documentation
 - [Impresso project website](https://impresso-project.ch/)
