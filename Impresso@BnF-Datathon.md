@@ -1,4 +1,4 @@
-📍 Bibliothèque nationale de France, site François Mitterrand, salle 70.
+📍 Bibliothèque nationale de France, site François Mitterrand, salle 70, [Google maps coordinate 48°49'57.5"N 2°22'36.8"E](https://maps.app.goo.gl/Ep4Pd2T3Ab42YHqW7). 
 
 📆 28-30 October 2026
 
