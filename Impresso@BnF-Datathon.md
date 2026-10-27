@@ -24,12 +24,15 @@
     <th width="150">Details</th>
   </tr>
   <tr><td>09:00–09:30</td><td>Arrival of participants</td><td></td></tr>
-  <tr><td>09:30–10:25</td><td>Presentations from the Impresso project and BnF Datalab</td><td>Impresso team/BnF</td></tr>
-  <tr><td>10:30–10:45</td><td>Creating and managing access to the Impresso Web App</td><td>Impresso team</td></tr>
-  <tr><td>10:45–11:15</td><td>Introduction to the Impresso Web App</td><td>Impresso team</td></tr>
-  <tr><td>11:15–11:45</td><td>☕ T-break!</td><td></td></tr>
-  <tr><td>11:45–12:15</td><td>Introduction to the Impresso Datalab, including embeddings</td><td>Impresso team</td></tr>
-  <tr><td>12:15–12:45</td><td>Introduction to the Datathon’s agenda and research themes/challenges</td><td>Impresso team</td></tr>
+  <tr><td>09:30–10:00</td><td>General introduction</td><td>Impresso team / BnF</td></tr>
+  <tr><td>10:00–10:10</td><td>Getting to know each other – Round 1</td><td>All participants</td></tr>
+  <tr><td>10:10–10:50</td><td>Impresso project, data, and processing – in a nutshell</td><td>Impresso team</td></tr>
+  <tr><td>10:50–11:00</td><td>Access set-up for participants</td><td>Impresso team</td></tr>
+  <tr><td>11:00–11:30</td><td>☕ T-break!</td><td></td></tr>
+  <tr><td>11:30–12:00</td><td>Impresso Web App</td><td>Impresso team</td></tr>
+  <tr><td>12:00–12:25</td><td>Impresso Datalab</td><td>Impresso team</td></tr>
+  <tr><td>12:25–12:35</td><td>Getting to know each other – Round 2</td><td>All participants</td></tr>
+  <tr><td>12:35–12:45</td><td>Research directions, how to work, and instructions for the afternoon</td><td>Impresso team</td></tr>
   <tr><td>12:45–14:00</td><td>🍽️ Lunch break</td><td></td></tr>
 </table>
 
