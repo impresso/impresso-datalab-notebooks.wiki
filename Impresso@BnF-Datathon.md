@@ -11,8 +11,6 @@
 
 :memo:[FigJam](https://www.figma.com/board/afFNk04jvBegLhKSg0cn8z/Impresso-BnF-Datalab-Event?node-id=0-1&t=jHLibRFrlu07GRjI-1)
 
-[Multimodal nb](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/impresso@bnf/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb#scrollTo=LnnhNWglqr-D)
-
 # Datathon programme
 
 ## Wednesday 28 october
