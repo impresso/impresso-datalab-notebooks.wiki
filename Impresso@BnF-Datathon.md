@@ -5,6 +5,8 @@
 # 📚 Workshop materials
 💾 [Google drive](https://drive.google.com/drive/u/0/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg)
 
+:memo:[Presentation](https://docs.google.com/presentation/d/1_U4-UcjnNJl9jX9PGyXNdQTQ4NYYWGmHc8trBidYyDc/edit?usp=sharing)
+
 # Datathon programme
 
 ## Wednesday 28 october
