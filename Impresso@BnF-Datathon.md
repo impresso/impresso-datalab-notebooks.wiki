@@ -7,6 +7,8 @@
 
 :memo:[Presentation](https://docs.google.com/presentation/d/1_U4-UcjnNJl9jX9PGyXNdQTQ4NYYWGmHc8trBidYyDc/edit?usp=sharing)
 
+[Multimodal nb](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/impresso@bnf/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb#scrollTo=LnnhNWglqr-D)
+
 # Datathon programme
 
 ## Wednesday 28 october
