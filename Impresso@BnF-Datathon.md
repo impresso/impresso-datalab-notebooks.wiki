@@ -5,6 +5,8 @@
 # 📚 Workshop materials
 💾 [Google drive](https://drive.google.com/drive/u/0/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg)
 
+:memo:[deck](https://docs.google.com/presentation/d/1lfpJIuBai9AzPxKaquLOaactGlQ8aU3bu_za4HysQOQ/edit?usp=sharing)
+
 :memo:[Presentation](https://docs.google.com/presentation/d/1_U4-UcjnNJl9jX9PGyXNdQTQ4NYYWGmHc8trBidYyDc/edit?usp=sharing)
 
 [Multimodal nb](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/impresso@bnf/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb#scrollTo=LnnhNWglqr-D)
