@@ -10,6 +10,7 @@
 :memo:[Presentation](https://docs.google.com/presentation/d/1_U4-UcjnNJl9jX9PGyXNdQTQ4NYYWGmHc8trBidYyDc/edit?usp=sharing)
 
 :memo:[FigJam](https://www.figma.com/board/afFNk04jvBegLhKSg0cn8z/Impresso-BnF-Datalab-Event?node-id=0-1&t=jHLibRFrlu07GRjI-1)
+
 [Multimodal nb](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/impresso@bnf/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb#scrollTo=LnnhNWglqr-D)
 
 # Datathon programme
@@ -51,10 +52,10 @@
     <th width="350">Activity</th>
     <th width="150">Details</th>
   </tr>
-  <tr><td>14:00–15:00</td><td>Demo of the Datalab and Web App</td><td>Group work</td></tr>
-  <tr><td>15:00–15:30</td><td>☕ T-break!</td><td></td></tr>
-  <tr><td>15:30–17:00</td><td>Defining each group’s project tasks and timeline</td><td>Group work</td></tr>
-  <tr><td>17:00–17:30</td><td>Round-table of each project’s high-level goals and composition</td><td>Plenary</td></tr>
+  <tr><td>14:00–15:00</td><td>Hands-on stations: Web App, Datalab, Models</td><td>Group work</td></tr>
+  <tr><td>15:00–15:30</td><td>Break</td><td></td></tr>
+  <tr><td>15:30–17:00</td><td>Group work: define your project and first steps</td><td>Group work</td></tr>
+  <tr><td>17:00–17:30</td><td>Short presentations of each group’s goals</td><td>Plenary</td></tr>
   <tr><td>17:30</td><td>🏁 End of Day 1</td><td></td></tr>
 </table>
 
