@@ -11,7 +11,13 @@
 
 :memo:[FigJam](https://www.figma.com/board/afFNk04jvBegLhKSg0cn8z/Impresso-BnF-Datalab-Event?node-id=0-1&t=jHLibRFrlu07GRjI-1)
 
-[multimodal-embeddings](https://colab.research.google.com/drive/1_wACEGR9y_31_jMMNOctd3AygUXMFVfa)
+# Installation (python library and API)
+
+`%pip install "git+https://github.com/impresso/impresso-py.git@rev-2026-10-08"`
+
+`from impresso import connect, OR, AND, DateRange`
+
+`client = connect(public_api_url="https://dev.impresso-project.ch/public-api/v1")`
 
 # Datathon programme
 
