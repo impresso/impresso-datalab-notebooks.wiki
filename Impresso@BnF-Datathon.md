@@ -3,6 +3,9 @@
 📆 28-30 October 2026
 
 # 📚 Workshop materials
+
+**:mag: [Feedback survey](https://docs.google.com/forms/d/e/1FAIpQLSeIe6x0iay9UQKJh7_DxH-Oyfc0El7Nc1sku6MeQNDETn_juQ/viewform)**
+
 💾 [Google drive](https://drive.google.com/drive/u/0/folders/1z94yakzQrpAuODadySRC1qTiYyy_0SBg)
 
 :memo:[deck](https://docs.google.com/presentation/d/1lfpJIuBai9AzPxKaquLOaactGlQ8aU3bu_za4HysQOQ/edit?usp=sharing)
@@ -138,8 +141,6 @@
 </table>
 
 
-# Feedback
-:mag: [Feedback survey](https://docs.google.com/forms/d/e/1FAIpQLSeIe6x0iay9UQKJh7_DxH-Oyfc0El7Nc1sku6MeQNDETn_juQ/viewform)
 
 # 📝 General documentation
 - [Impresso project website](https://impresso-project.ch/)
