@@ -9,6 +9,9 @@ Instructions on how to access the materials:
 - Click ‘enter’ to start
 - Go through readings 3.1, 3.2 and 3.3. (If you are curious and have time, you can also do 3.4, but it’s not essential).
 
+### ✉️ Create an account in Impresso 
+- Impresso Web App: https://impresso-project.ch/app/
+
 ### 💻 Materials for the classroom
 Jupyter notebook: https://colab.research.google.com/drive/1ywUIGzHF8K8oxlvP-RXNIvxuOBM03RO8?usp=sharing
 
