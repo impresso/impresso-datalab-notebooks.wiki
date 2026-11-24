@@ -10,6 +10,7 @@ Instructions on how to access the materials:
 - Go through readings 3.1, 3.2 and 3.3. (If you are curious and have time, you can also do 3.4, but it’s not essential).
 
 ### ✉️ Create an account in Impresso 
+Choose ’student plan’ and make sure to use your student account (not the one containing numbers, but the one containing your name).
 - Impresso Web App: https://impresso-project.ch/app/
 
 ### 💻 Materials for the classroom
