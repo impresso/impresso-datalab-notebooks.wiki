@@ -19,3 +19,7 @@ Save a copy of the Jupyter notebook in your Google drive before starting running
 - Impresso Web App: https://impresso-project.ch/app/
 - Impresso Datalab: https://impresso-project.ch/datalab/
 - Impresso HuggingFace: https://huggingface.co/impresso-project
+
+### 📈 Survey
+Please, feel the feedback survey before you leave: https://forms.gle/S2nmrnBmEwav8coK8
+
