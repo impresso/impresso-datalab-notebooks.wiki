@@ -14,6 +14,8 @@ Each page is dedicated to an event organised by Impresso, and contains the neces
 - Impresso HuggingFace: https://huggingface.co/impresso-project
 
 ### 📻 Previous workshops
+- [Introduction to Entity Processing, MADIPH University of Luxembourg 24.11.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Introduction-to-Entity-Processing-MADIPH-Uni.lu)
+- [Impresso@BnF Datathon - 28-30.10.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Impresso@BnF-Datathon)
 - [DH Benelux 2026 - 02.06.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/DH-Benelux-2026-%E2%80%90-Maastricht-2-June-2026)
 - [C²DH Training Trading Zones ‐ Introducing the Impresso Datalab ‐ 24.03.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/C%C2%B2DH-Training-Trading-Zones-%E2%80%90-Introducing-the-Impresso-Datalab-%E2%80%90-24.03.2026)
 - [Introducing the Impresso Web App ‐ C²DH Training Trading Zones, 20.01.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Introducing-the-Impresso-Web-App-%E2%80%90-C%C2%B2DH-Training-Trading-Zones,-20.01.2026)
