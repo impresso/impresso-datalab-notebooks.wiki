@@ -7,7 +7,6 @@ Each page is dedicated to an event organised by Impresso, and contains the neces
 - [Introduction to Entity Processing, MADIPH University of Luxembourg 24.11.2026](https://github.com/impresso/impresso-datalab-notebooks/wiki/Introduction-to-Entity-Processing-MADIPH-Uni.lu)
 
 ### 📝 General Documentation & Resources
-- Impresso Notebook on multimodal embeddings: [link to Google Colab](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/workshop_resources/ws4-embeddings/explore_multimodal-embeddings.ipynb)
 - Impresso Web App: https://impresso-project.ch/app/
 - Impresso Datalab: https://impresso-project.ch/datalab/
 - Impresso project Website: https://impresso-project.ch/
